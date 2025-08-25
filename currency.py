@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = 'fca_live_RqDCgr505DTGrLPcwRgoQZwj0gGCl7K0aK2kGFTB'
+API_KEY = ' #put api key here '
 BASE_URL = f"https://api.freecurrencyapi.com/v1/latest?apikey={API_KEY}"
 
 CURRENCIES = ['USD', 'CAD', 'EUR', 'AUD']
@@ -30,4 +30,5 @@ while True:
     del data[base]
     for ticker, value in data.items():
         print(f'{ticker}: {value}')
+
         continue
